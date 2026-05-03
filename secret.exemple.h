@@ -1,0 +1,40 @@
+// Arquivo gerado automaticamente por config_mosquitto.py
+// NÃO editar manualmente nem versionar.
+#ifndef SECRET_H
+#define SECRET_H
+
+// ---------------- Wi-Fi ----------------
+#define WIFI_SSID ""
+#define WIFI_PASS ""
+
+// ---------------- MQTT ----------------
+#define MQTT_SERVER ""
+#define MQTT_PORT   8883
+#define MQTT_USER   "esp32"
+#define MQTT_PASS   "1234"
+#define MQTT_TOPIC  "esp32/rain_sensor"
+
+// ---------------- TLS: CA ----------------
+const char *MQTT_CA_CERT = R"EOF(
+-----BEGIN CERTIFICATE-----
+MIIDBTCCAe2gAwIBAgIUFXj41f/2l1fpHZ06PATUYmaAouQwDQYJKoZIhvcNAQEL
+BQAwEjEQMA4GA1UEAwwHTVFUVC1DQTAeFw0yNjA1MDMyMjA2MzJaFw0yNzA1MDMy
+MjA2MzJaMBIxEDAOBgNVBAMMB01RVFQtQ0EwggEiMA0GCSqGSIb3DQEBAQUAA4IB
+DwAwggEKAoIBAQDPcEaPsxga4iq8jgIn7XlsBD5hvRW7svo2xxLD/qDeZFDNpx/K
+9p/GasMYkVAEeucNz3m3AJrKctg6DQyIOtS/2XtaOTjnecF0J3pWDcRPOiMo/s3x
+/7AqhtUIFE95DEwM3XW11XQOM1Z4y9ldD4C/EoJvyZYDwe/7libUVMkhHO7gfEQn
+V2fF3ZN4uFJNVeFshQ9eo0rDs872EOVq5BaCaFbwQCBpEcM9OA4k6oHQrU6TpLXr
+gAegKW5gfA7ZzVw98vLfUPZCfyIBKBMygrKJeWr2Hxj0E4eCmXpW2rrCi3mq3WGw
+rOgtxsRCwwdKZPPcvPk7ofpPFKlQhKAHq2g3AgMBAAGjUzBRMB0GA1UdDgQWBBTn
+GAPG9FRNMJxfEuEasVY7Vu8Z6TAfBgNVHSMEGDAWgBTnGAPG9FRNMJxfEuEasVY7
+Vu8Z6TAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBAQCprZ2Cpl/H
+LfBlQVmx1Di3Y5kQFbPDoKjkBiRonYIAP1mZIQWWSARTqejAnP7GRcUsfKM3a0IH
+bV/7WxExS3vd8A+wQdhrK38SmvGArR/dNoSZCVqOqG0omanQ289u270Pn9R4haOf
+b7kZV5QuLyqZsCxUGsPPijciXO+aPeydhVOW9v1dFcKrbMyI91GW/WdjJvYglO9f
+IE3oEXSYTxx7balFZ0yrt+DSKpTw6F+eNWUapuYDlkEOxAxaEQAhvRPGiKUsJCzS
+govcebgQ29rfjXGTq1p0qN/FjE9X2q+LWeouQEDpuXXhjFMptgiXvRQDjQ9n4yG4
+WdvqtugrhiZJ
+-----END CERTIFICATE-----
+)EOF";
+
+#endif // SECRET_H
