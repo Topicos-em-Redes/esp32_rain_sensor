@@ -40,11 +40,12 @@ void reconnect_mqtt() {
 
 void setup() {
   Serial.begin(115200);
-  delay(1000);
 
   setup_wifi();
 
   esp_client.setCACert(MQTT_CA_CERT);
+  esp_client.setCertificate(MQTT_CLIENT_CERT);
+  esp_client.setPrivateKey(MQTT_CLIENT_KEY);
   esp_client.setTimeout(15);
 
   mqtt_client.setServer(MQTT_SERVER, MQTT_PORT);
