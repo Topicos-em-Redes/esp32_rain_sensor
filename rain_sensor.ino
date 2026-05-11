@@ -69,5 +69,5 @@ void loop() {
     Serial.println("publish failed");
   }
 
-  delay(500);
+  delay(5000);
 }
